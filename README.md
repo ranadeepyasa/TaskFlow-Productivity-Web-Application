@@ -138,4 +138,4 @@ Add your captured screenshots to `assets/images/` and link them here before subm
 
 ## License & Author
 
-Created by **Ranadeep** for the **Synent Technologies Web Development Internship — Task 5**.
+Created by **Ranadeep** for the **Synent Technologies Web Development Internship **.
